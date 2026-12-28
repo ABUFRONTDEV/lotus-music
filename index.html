@@ -810,8 +810,8 @@ fontsReady.then(() => {
 let started = false;
 window.onYouTubeIframeAPIReady = () => {
   new YT.Player('yt', {
-    width:200, height:200, videoId:'Phib_6eEvmE',
-    playerVars:{playsinline:1, rel:0, loop:1, playlist:'Phib_6eEvmE'},
+    width:200, height:200, videoId:'tcu0K2mKuVQ',
+    playerVars:{playsinline:1, rel:0, loop:1, playlist:'tcu0K2mKuVQ'},
     events:{onStateChange:e => {             // first play: run the animation again, together with the song
       if(e.data === YT.PlayerState.PLAYING && !started){ started = true; if(window.lotusReady) window.replayLotus(); }
     }}
